@@ -6,6 +6,8 @@ V1.1.0 · 背单词队 · 郭文畅独立开发
 
 ## 开始游戏
 
+[立即试玩](https://livreee.github.io/wordbound/)
+
 打开本仓库的 GitHub Pages 网站，或下载仓库后用新版 Edge / Chrome 打开 `index.html`。浏览器需要支持 WebGL 并启用图形加速。所有运行资源均在本仓库中，无需安装依赖或登录。
 
 ## 玩法
