@@ -1,0 +1,8 @@
+﻿分年级词库说明
+
+三至六年级采用人教PEP三年级起点经典版（2012/2013版序列）的公开词表整理数据，按上下册标记；不是2024年起修订教材的逐册同步词表。
+数据参考 RealKai42/qwerty-learner public/dicts/PEPXiaoXue3_1_T.json 至 PEPXiaoXue6_2_T.json。
+项目地址：https://github.com/RealKai42/qwerty-learner
+词表整理文件 vocabulary.js 随 GPL-3.0 许可文本提供；修改包括译义简化、词形修订、去重合并、年级与册别标记。原始文件与修改规则保留在工作区参考资料。
+一二年级为本项目启蒙词汇；短语和句型按游戏输入方式整理。
+核对日期：2026-11-30。

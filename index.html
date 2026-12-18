@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#252b25"><title>词境探险 · Wordbound Atlas</title>
+  <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/base.css"><link rel="stylesheet" href="styles/game.css"><link rel="stylesheet" href="styles/panels.css"><link rel="stylesheet" href="styles/hud.css">
+</head>
+<body>
+<main id="game">
+  <div id="world" aria-label="微光丛林探索场景"></div><div class="vignette"></div>
+  <header class="topbar">
+    <button class="brand" data-panel="home" aria-label="返回探险"><img src="assets/crest.svg" alt=""><span><small>WORDBOUND</small><b>词境探险</b><em>THE LANGUAGE OF THE WILD</em></span></button>
+    <nav aria-label="游戏导航"><button class="active" data-panel="home">⌖ <span>丛林探索</span></button><button data-panel="map">◈ <span>世界地图</span><kbd>M</kbd></button><button data-panel="journal">▤ <span>单词图鉴</span><kbd>G</kbd></button><button data-panel="progress">♧ <span>探险手记</span><kbd>R</kbd></button></nav>
+    <div class="top-actions"><span class="solo">● 单人远征</span><button id="sound" aria-label="开启音效" title="开启音效">♪</button><button id="fullscreen" aria-label="切换全屏" title="全屏">⛶</button><button data-panel="settings" aria-label="设置" title="设置">⚙</button></div>
+  </header>
+  <div id="hud">
+    <div class="left-stack"><section class="hud-block " data-hud="status"><button class="hud-toggle" data-hud-toggle="status" aria-controls="hud-status-content" aria-expanded="true" aria-label="收起旅人状态" title="收起旅人状态"><span class="hud-icon" aria-hidden="true">✧</span><span class="hud-label">旅人状态</span><span class="hud-chevron" aria-hidden="true">−</span></button><div id="hud-status-content" class="hud-content"><section class="player-status"><div class="rank-crest">✧<small id="rank">01</small></div><div class="player-details"><div class="player-name">旅人 <small>见习词语守护者</small></div><div class="vital-row"><span>♥</span><div class="bar"><i id="health-bar"></i></div><small id="health-text">100 / 100</small></div><div class="vital-row gold"><span>✦</span><div class="bar energy"><i></i></div><small>专注力</small></div><p>✧ 微光伙伴 <span>每个单词，都是前行的力量</span></p></div></section></div></section><section class="hud-block " data-hud="quest"><button class="hud-toggle" data-hud-toggle="quest" aria-controls="hud-quest-content" aria-expanded="true" aria-label="收起主线任务" title="收起主线任务"><span class="hud-icon" aria-hidden="true">◇</span><span class="hud-label">主线任务</span><span class="hud-chevron" aria-hidden="true">−</span></button><div id="hud-quest-content" class="hud-content"><aside class="quest"><h1>遗失的词语<br>丛林的回声</h1><p class="subtle">每一段旅途，都从一个单词开始。</p><div class="difficulty">✦ ✦ ◇ <span>第一章 · 微光丛林</span></div><ol><li id="quest-explore" class="current"><span>⌖</span>寻找丛林守护兽 <small>0 / 3</small></li><li id="quest-spell"><span>✎</span>用拼写唤醒词语 <small>0</small></li><li id="quest-choice"><span>◈</span>用理解消除迷雾 <small>0</small></li></ol><button class="text-button" data-panel="help">探险指南 <span>→</span></button></aside></div></section></div>
+
+    <div class="compass"><span>W</span><i>· · · ·</i><span>NW</span><i>· · · ·</i><b>N</b><i>· · · ·</i><span>NE</span><i>· · · ·</i><span>E</span><strong>◆</strong></div>
+    <section class="weather"><div><span class="sun">☼</span><div><small>THE LIVING WORLD</small><h3>林间晴昼 <i>·</i></h3></div><b>24°</b></div><p>风拂过树梢，带来林间轻柔的低语。</p><div class="weather-line"></div><small>西南风 · 8 km/h <span>适宜探索</span></small></section>
+
+    <section class="hud-block minimap-dock" data-hud="map"><button class="hud-toggle" data-hud-toggle="map" aria-controls="hud-map-content" aria-expanded="true" aria-label="收起丛林地图" title="收起丛林地图"><span class="hud-icon" aria-hidden="true">⌖</span><span class="hud-label">丛林地图</span><span class="hud-chevron" aria-hidden="true">−</span></button><div id="hud-map-content" class="hud-content"><button class="minimap-link" data-panel="map" aria-label="打开世界地图"><div class="map-heading">⌖ 微光丛林 <span>区域 01</span></div><canvas id="minimap" width="220" height="220"></canvas><div class="map-caption">● DAY 01 <span>探索中 <kbd>M</kbd></span></div></button></div></section>
+    <div class="world-title" aria-hidden="true"><div><i></i> THE GLOWING JUNGLE <i></i></div><h2>微光丛林</h2><p>以词语为钥，打开未知的世界。</p></div>
+    <section class="hud-block tools-dock" data-hud="tools"><button class="hud-toggle" data-hud-toggle="tools" aria-controls="hud-tools-content" aria-expanded="true" aria-label="收起旅人行囊" title="收起旅人行囊"><span class="hud-icon" aria-hidden="true">▤</span><span class="hud-label">旅人行囊</span><span class="hud-chevron" aria-hidden="true">−</span></button><div id="hud-tools-content" class="hud-content"><aside class="equipment"><small>YOUR WORDS ARE YOUR POWER</small><h3>✧ 旅人的词语之书 <span>I</span></h3><div class="segments"><i></i><i></i><i></i><i></i><i></i></div><div class="quick-items"><button id="rest" title="返回营地恢复" aria-label="返回营地恢复">♧<small>休整</small></button><button id="find-monster" title="自动走向下一个守护兽">⌖<small>寻迹</small></button><button data-panel="journal">▤<small>词典</small></button><button data-panel="help">✧<small>指南</small></button></div><p><b id="crystals">0</b> 枚词语晶石 <span>探索 · 学习 · 成长</span></p></aside></div></section>
+    <button id="interact" class="interact" title="点击或按 E 自动寻迹，WASD 可接管移动"><kbd>E</kbd><span>追寻</span><small id="seek-distance">⌖</small></button>
+    <div class="touch-controls"><button data-move="up" aria-label="向前">↑</button><button data-move="left" aria-label="向左">←</button><button data-move="down" aria-label="向后">↓</button><button data-move="right" aria-label="向右">→</button></div>
+    <footer class="bottom"><small>WORDBOUND ATLAS <i>—</i> EXPEDITION 001</small><div><span><kbd>W A S D</kbd> 移动</span><span><kbd>SHIFT</kbd> 奔跑</span><span><kbd>E</kbd> 寻迹 / 交互</span><span><kbd>G</kbd> 单词图鉴</span><button data-panel="help"><kbd>H</kbd> 操作指南 →</button></div><span id="save-status">● 本地存档</span></footer>
+  </div>
+  <div id="overlay"></div><div id="toast" role="status" aria-live="polite"></div>
+  <div id="boot-error" hidden>场景启动遇到问题，请使用新版 Edge 或 Chrome 浏览器，并开启图形加速。<button onclick="location.reload()">重新载入</button></div>
+</main>
+<script src="assets/vendor/three.min.js"></script><script src="js/data.js"></script><script src="js/vocabulary.js"></script><script src="js/curriculum.js"></script><script src="js/store.js"></script><script src="js/quiz.js"></script><script src="js/ecology.js"></script><script src="js/world.js"></script><script src="js/ui.js"></script><script src="js/hud.js"></script><script src="js/app.js"></script>
+</body></html>
